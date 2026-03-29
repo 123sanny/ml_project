@@ -1,0 +1,4 @@
+[2026-03-28 16:21:04,486] 3 root - INFO -This is my first log
+[2026-03-28 16:21:04,487] 4 root - INFO -Data ingestion started
+[2026-03-28 16:21:04,487] 5 root - WARNING -This is a warning
+[2026-03-28 16:21:04,487] 6 root - ERROR -This is an error

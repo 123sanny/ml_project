@@ -1,0 +1,5 @@
+[2026-03-28 22:21:57,917] 19 root - INFO -Data Ingestion Started
+[2026-03-28 22:21:57,978] 33 root - INFO -data Ingestionn Completed
+[2026-03-28 22:21:57,978] 18 root - INFO -Data Transformation Started
+[2026-03-28 22:21:58,046] 31 root - INFO -Data Transformation Completed 
+[2026-03-28 22:21:58,046] 20 root - INFO -Model Training Started
